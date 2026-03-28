@@ -1,0 +1,5 @@
+{
+  "name": "Physics II AI Tutor",
+  "description": "An interactive, AI-powered learning platform for Physics II. Features context-aware quizzes using uploaded course materials and interactive simulations for circuits and phasors.",
+  "requestFramePermissions": []
+}
